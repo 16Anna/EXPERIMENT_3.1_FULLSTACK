@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/16Anna/EXPERIMENT_3.1_FULLSTACK.git/static/css/main.459c6352.css",
+    "main.js": "/16Anna/EXPERIMENT_3.1_FULLSTACK.git/static/js/main.bf8e732c.js",
+    "index.html": "/16Anna/EXPERIMENT_3.1_FULLSTACK.git/index.html",
+    "main.459c6352.css.map": "/16Anna/EXPERIMENT_3.1_FULLSTACK.git/static/css/main.459c6352.css.map",
+    "main.bf8e732c.js.map": "/16Anna/EXPERIMENT_3.1_FULLSTACK.git/static/js/main.bf8e732c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.459c6352.css",
+    "static/js/main.bf8e732c.js"
+  ]
+}
